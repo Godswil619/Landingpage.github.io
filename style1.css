@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ================= GLOBAL ================= */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* ================= HEADER ================= */
+.site-header {
+    background: #264156;
+    color: #fff;
+    padding: 15px 0;
+}
+
+.header-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo h1 {
+    font-size: 22px;
+}
+
+.main-nav a {
+    color: #fff;
+    margin: 0 12px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+.login-btn {
+    background: #fff;
+    color: #264156;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* ================= HERO ================= */
+.hero {
+  
+    
+  
+}
+
+.hero-overlay {
+    background: rgba(0,0,0,0.6);
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    color: #fff;
+    width: 90%;
+    max-width: 600px;
+    margin-left: 5%;
+}
+
+.hero-content h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+}
+
+.cta-btn {
+    background: #264156;
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* ================= ABOUT ================= */
+.about {
+    padding: 60px 0;
+    text-align: center;
+}
+
+/* ================= SERVICES ================= */
+.services {
+    background: #f4f4f4;
+    padding: 60px 0;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* ================= CTA ================= */
+.cta {
+    background: #264156;
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
